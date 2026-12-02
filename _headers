@@ -1,0 +1,12 @@
+# Cabeçalhos de segurança para o Cloudflare Pages.
+# Este arquivo só tem efeito no Cloudflare Pages. No computador local e no GitHub Pages ele é ignorado.
+# [FUTURO] Ao ativar o Cloudflare Web Analytics, acrescentar
+#   https://static.cloudflareinsights.com em script-src e
+#   https://cloudflareinsights.com em connect-src.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: DENY

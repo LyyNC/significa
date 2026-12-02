@@ -1,0 +1,14 @@
+# Arquivos internos do projeto: ficam só no computador, não vão para o GitHub
+CLAUDE.md
+REGISTRO.md
+PROMPT-INICIAL.md
+referencia/
+
+# Configurações locais e lixo do sistema
+.claude/
+.vscode/
+.env
+.env.*
+Thumbs.db
+desktop.ini
+.DS_Store

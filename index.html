@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Significa · Assessoria estatística para TCC, dissertações e artigos em Uberlândia</title>
+  <meta name="description" content="Assessoria estatística para estudantes, professores e pesquisadores em Uberlândia: análise estatística para TCC, dissertações, teses e artigos, do planejamento à interpretação dos resultados.">
+  <meta name="theme-color" content="#07111F">
+
+  <!-- [A CONFIRMAR] Domínio. Quando houver um endereço definitivo, adicionar aqui:
+       <link rel="canonical" href="https://SEU-DOMINIO/">
+       <meta property="og:url" content="https://SEU-DOMINIO/">
+       e trocar o og:image abaixo pelo endereço completo (https://SEU-DOMINIO/assets/img/og-image.png),
+       que é o formato que o WhatsApp exige para mostrar a prévia. -->
+
+  <!-- Open Graph (prévia do link no WhatsApp e redes sociais) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Significa">
+  <meta property="og:title" content="Significa · Assessoria Estatística">
+  <meta property="og:description" content="Dados com significado para a sua pesquisa. Apoio estatístico para TCCs, dissertações, teses e artigos, com explicação clara em cada etapa.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo da Significa, uma curva normal com a cauda em destaque, e o texto: Dados com significado para a sua pesquisa.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@1,6..72,500&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Significa Assessoria Estatística",
+    "alternateName": "Significa",
+    "slogan": "Dados com significado para a sua pesquisa.",
+    "description": "Assessoria estatística para estudantes, professores e pesquisadores: planejamento estatístico, análise estatística para TCC, dissertações, teses e artigos, modelagem, visualização e apoio à produção científica.",
+    "image": "assets/img/og-image.png",
+    "logo": "assets/logo/favicon.svg",
+    "areaServed": {
+      "@type": "City",
+      "name": "Uberlândia",
+      "containedInPlace": { "@type": "State", "name": "Minas Gerais" }
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Lincon Pacífico"
+    },
+    "knowsAbout": [
+      "Assessoria estatística",
+      "Análise estatística para TCC",
+      "Planejamento de experimentos",
+      "Cálculo do tamanho da amostra",
+      "Regressão e modelos estatísticos",
+      "R",
+      "Python",
+      "Jamovi"
+    ],
+    "inLanguage": "pt-BR"
+  }
+  </script>
+
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== TOPO ESCURO ===================== -->
+  <header class="topo escuro">
+    <div class="container">
+      <div class="barra">
+        <a href="#" class="marca" aria-label="Significa, voltar ao início">
+          <svg width="44" height="30" viewBox="-1 0 50 32" aria-hidden="true" focusable="false"><path d="M28.5 29 L28.5 14.5 L30.1 17.8 L31.8 20.8 L33.4 23.3 L35.0 25.2 L36.6 26.6 L38.2 27.6 L39.9 28.2 L41.5 28.6 L43.1 28.8 L44.8 28.9 L46.4 28.9 L48.0 29.0 L48 29 Z" fill="#F2B56B"/><line x1="0" y1="29.5" x2="48" y2="29.5" stroke="#9CCFF2" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/><path d="M0.0 28.6 L4.0 27.5 L8.0 24.1 L10.0 21.2 L12.0 17.6 L14.0 13.4 L16.0 9.4 L18.0 6.1 L20.0 4.2 L22.0 4.2 L24.0 6.1 L26.0 9.4 L28.0 13.4 L30.0 17.6 L32.0 21.2 L34.0 24.1 L36.0 26.1 L40.0 28.2 L44.0 28.8 L48.0 29.0" fill="none" stroke="#9CCFF2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="marca__nome">significa</span>
+        </a>
+
+        <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
+          <span class="menu-botao__linhas" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menu</span>
+        </button>
+
+        <nav id="menu-principal" class="menu" aria-label="Principal">
+          <a href="#servicos">Serviços</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a href="#orcamento" class="menu__cta">Pedir orçamento</a>
+        </nav>
+      </div>
+
+      <div class="hero">
+        <div class="hero__texto">
+          <span class="selo">assessoria estatística · pesquisa acadêmica</span>
+          <h1>Dados com <em>significado</em> para a sua pesquisa.</h1>
+          <p class="hero__apoio">Do planejamento à interpretação dos resultados: apoio estatístico para TCCs, dissertações, teses e artigos, com explicação clara em cada etapa.</p>
+          <div class="hero__botoes">
+            <a href="#orcamento" class="botao botao--principal" data-whatsapp>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+              Conversar pelo WhatsApp
+            </a>
+            <a href="#servicos" class="botao botao--contorno">Conhecer os serviços</a>
+          </div>
+          <a href="#sobre" class="autor">
+            <img src="assets/img/lincon-avatar.jpg" alt="" width="64" height="64">
+            <span class="autor__info">
+              <span class="autor__nome">Lincon Pacífico</span>
+              <span class="autor__curso">Ciência de Dados e Estatística · UFU</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="grafico">
+          <div class="grafico__topo">
+            <span class="grafico__rotulo">distribuição amostral</span>
+            <span class="grafico__alfa">α = 0,05</span>
+          </div>
+          <svg viewBox="0 0 620 150" aria-hidden="true" focusable="false">
+            <rect x="3.0" y="129.1" width="32.8" height="0.9" rx="3" fill="#24436F"/><rect x="41.8" y="126.8" width="32.8" height="3.2" rx="3" fill="#24436F"/><rect x="80.5" y="121.7" width="32.8" height="8.3" rx="3" fill="#24436F"/><rect x="119.2" y="109.7" width="32.8" height="20.3" rx="3" fill="#24436F"/><rect x="158.0" y="90.3" width="32.8" height="39.7" rx="3" fill="#24436F"/><rect x="196.8" y="74.3" width="32.8" height="55.7" rx="3" fill="#24436F"/><rect x="235.5" y="53.6" width="32.8" height="76.4" rx="3" fill="#24436F"/><rect x="274.2" y="16.2" width="32.8" height="113.8" rx="3" fill="#24436F"/><rect x="313.0" y="32.7" width="32.8" height="97.3" rx="3" fill="#24436F"/><rect x="351.8" y="48.2" width="32.8" height="81.8" rx="3" fill="#24436F"/><rect x="390.5" y="58.2" width="32.8" height="71.8" rx="3" fill="#24436F"/><rect x="429.2" y="91.9" width="32.8" height="38.1" rx="3" fill="#24436F"/><rect x="468.0" y="108.4" width="32.8" height="21.6" rx="3" fill="#F2B56B"/><rect x="506.8" y="121.5" width="32.8" height="8.5" rx="3" fill="#F2B56B"/><rect x="545.5" y="126.7" width="32.8" height="3.3" rx="3" fill="#F2B56B"/><rect x="584.2" y="129.1" width="32.8" height="0.9" rx="3" fill="#F2B56B"/>
+            <path d="M0.0 129.5 L31.0 128.6 L62.0 126.4 L93.0 122.0 L124.0 114.1 L155.0 101.5 L186.0 83.9 L217.0 63.1 L248.0 42.7 L279.0 27.6 L310.0 22.0 L341.0 27.6 L372.0 42.7 L403.0 63.1 L434.0 83.9 L465.0 101.5 L496.0 114.1 L527.0 122.0 L558.0 126.4 L589.0 128.6 L620.0 129.5" fill="none" stroke="#9CCFF2" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="0" y1="131" x2="620" y2="131" stroke="#3A5680" stroke-width="1"/>
+          </svg>
+          <!-- Excel e SPSS mantidos conforme o design (decisão de 02/12/2026, ver REGISTRO.md) -->
+          <ul class="ferramentas" aria-label="Ferramentas">
+            <li>R</li>
+            <li>Python</li>
+            <li>Jamovi</li>
+            <li>Excel</li>
+            <li>SPSS</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== PARA QUEM É ===================== -->
+    <section class="secao secao--branca secao--para-quem" aria-labelledby="titulo-para-quem">
+      <div class="container secao__corpo">
+        <div class="cabecalho cabecalho--680" data-revelar>
+          <span class="rotulo">// para quem é</span>
+          <h2 id="titulo-para-quem" class="titulo-secao">Apoio estatístico em cada fase da vida acadêmica</h2>
+        </div>
+        <div class="grade">
+          <div class="publico" data-revelar>
+            <h3>Graduação</h3>
+            <p>TCCs, iniciação científica e trabalhos com análise de dados.</p>
+          </div>
+          <div class="publico" data-revelar>
+            <h3>Pós-graduação</h3>
+            <p>Dissertações, teses e artigos com pesquisa quantitativa.</p>
+          </div>
+          <div class="publico" data-revelar>
+            <h3>Professores e pesquisadores</h3>
+            <p>Planejamento de experimentos, análise e preparação de publicações.</p>
+          </div>
+          <div class="publico" data-revelar>
+            <h3>Profissionais</h3>
+            <p>Organização, análise e interpretação de dados para decisões.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section id="servicos" class="secao secao--nevoa" aria-labelledby="titulo-servicos">
+      <div class="container secao__corpo">
+        <div class="cabecalho cabecalho--860" data-revelar>
+          <span class="rotulo">// serviços</span>
+          <h2 id="titulo-servicos" class="titulo-secao">Da pergunta de pesquisa à tabela final</h2>
+          <p class="texto-apoio texto-apoio--620">Não é preciso saber qual teste usar. Basta contar o objetivo da pesquisa, e a Significa indica o caminho estatístico mais adequado.</p>
+        </div>
+        <div class="grade">
+          <article class="servico" data-revelar>
+            <span class="servico__num">01</span>
+            <h3>Planejamento estatístico</h3>
+            <ul>
+              <li>Escolha da metodologia</li>
+              <li>Cálculo do tamanho da amostra</li>
+              <li>Planejamento de experimentos</li>
+              <li>Indicação dos testes adequados</li>
+            </ul>
+          </article>
+          <article class="servico" data-revelar>
+            <span class="servico__num">02</span>
+            <h3>Análise estatística</h3>
+            <ul>
+              <li>Estatística descritiva</li>
+              <li>Testes paramétricos e não paramétricos</li>
+              <li>ANOVA e comparação entre grupos</li>
+              <li>Correlação e associação</li>
+            </ul>
+          </article>
+          <article class="servico" data-revelar>
+            <span class="servico__num">03</span>
+            <h3>Modelagem e visualização</h3>
+            <ul>
+              <li>Regressão e modelos estatísticos</li>
+              <li>Análise exploratória</li>
+              <li>Gráficos prontos para publicação</li>
+              <li>Organização da base de dados</li>
+            </ul>
+          </article>
+          <article class="servico" data-revelar>
+            <span class="servico__num">04</span>
+            <h3>Apoio à produção científica</h3>
+            <ul>
+              <li>Interpretação dos resultados</li>
+              <li>Tabelas e gráficos padronizados</li>
+              <li>Revisão da metodologia estatística</li>
+              <li>Preparação para submissão</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO FUNCIONA ===================== -->
+    <section id="como-funciona" class="secao secao--branca" aria-labelledby="titulo-como-funciona">
+      <div class="container secao__corpo">
+        <div class="cabecalho cabecalho--640" data-revelar>
+          <span class="rotulo">// como funciona</span>
+          <h2 id="titulo-como-funciona" class="titulo-secao">Cinco passos, sem complicação</h2>
+        </div>
+        <ol class="etapas">
+          <li class="etapa" data-revelar>
+            <span class="etapa__num" aria-hidden="true">01</span>
+            <h3>Você conta a sua necessidade</h3>
+            <p>Pelo WhatsApp ou pelo formulário, em poucas linhas.</p>
+          </li>
+          <li class="etapa" data-revelar>
+            <span class="etapa__num" aria-hidden="true">02</span>
+            <h3>Avaliação do projeto</h3>
+            <p>Reunião inicial sem custo para entender os objetivos e tirar dúvidas. Se possível, você envia uma amostra anonimizada dos dados para uma análise prévia e sigilosa.</p>
+          </li>
+          <li class="etapa" data-revelar>
+            <span class="etapa__num" aria-hidden="true">03</span>
+            <h3>Proposta e orçamento</h3>
+            <p>Proposta clara e detalhada, com escopo, prazo e valor, antes de qualquer trabalho começar.</p>
+          </li>
+          <li class="etapa" data-revelar>
+            <span class="etapa__num" aria-hidden="true">04</span>
+            <h3>Realização da assessoria</h3>
+            <p>Análises feitas com cuidado e com você acompanhando, seguindo o rigor metodológico esperado por bancas e comitês de ética.</p>
+          </li>
+          <li class="etapa etapa--final" data-revelar>
+            <span class="etapa__num" aria-hidden="true">05</span>
+            <h3>Entrega e explicação</h3>
+            <p>Resultados, tabelas e gráficos, explicados para você defender.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIÊNCIA ===================== -->
+    <section class="secao secao--nevoa" aria-labelledby="titulo-experiencia">
+      <div class="container secao__corpo">
+        <div class="cabecalho cabecalho--680" data-revelar>
+          <span class="rotulo">// experiência</span>
+          <h2 id="titulo-experiencia" class="titulo-secao">Pesquisas que já receberam apoio</h2>
+          <p class="texto-apoio">Os detalhes ficam em sigilo. Aqui aparecem apenas a área e o tipo de apoio.</p>
+        </div>
+        <div class="grade">
+          <article class="caso" data-revelar>
+            <div class="caso__topo">
+              <h3>Enfermagem</h3>
+              <span class="caso__status">artigo em fase de publicação</span>
+            </div>
+            <p>Análise estatística de um estudo sobre busca de informações e tomada de decisão durante a gestação.</p>
+          </article>
+          <article class="caso" data-revelar>
+            <div class="caso__topo">
+              <h3>Cirurgia</h3>
+              <span class="caso__status">estudo em fase de submissão</span>
+            </div>
+            <p>Comparação estatística entre duas técnicas cirúrgicas em um grupo de pacientes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section id="sobre" class="secao secao--branca" aria-labelledby="titulo-sobre">
+      <div class="container sobre">
+        <img class="sobre__foto" src="assets/img/lincon-sobre.jpg" alt="Foto de Lincon Pacífico" width="380" height="475" loading="lazy" decoding="async" data-revelar>
+        <div class="sobre__texto" data-revelar>
+          <span class="rotulo">// sobre</span>
+          <h2 id="titulo-sobre" class="titulo-secao">Olá, eu sou o Lincon Pacífico.</h2>
+          <p>Sou estudante do 6º período de Ciência de Dados e Estatística na UFU e fundador e presidente do DataLab, a Liga Acadêmica de Ciência de Dados e Inteligência Artificial. Já atuei na análise estatística de artigos científicos nas áreas da medicina e da enfermagem.</p>
+          <p>Criei a Significa para que a estatística deixe de ser um obstáculo na sua pesquisa. Ainda em formação, trabalho com valores pensados para a realidade de quem pesquisa, sem abrir mão do cuidado em cada análise.</p>
+          <div class="compromisso">
+            <h3>Compromisso com a sua autoria</h3>
+            <p>A assessoria apoia o seu trabalho, não o substitui. Você continua autor e responsável pela pesquisa, e sai entendendo cada resultado para apresentar e defender com segurança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DÚVIDAS ===================== -->
+    <section id="duvidas" class="secao secao--nevoa" aria-labelledby="titulo-duvidas">
+      <div class="container secao__corpo">
+        <div class="cabecalho" data-revelar>
+          <span class="rotulo">// dúvidas frequentes</span>
+          <h2 id="titulo-duvidas" class="titulo-secao">Perguntas que sempre chegam</h2>
+        </div>
+        <div class="grade">
+          <div class="duvida" data-revelar>
+            <h3>Quanto custa?</h3>
+            <p>Cada pesquisa recebe um orçamento personalizado, que considera a complexidade da análise, o volume de dados e o prazo. O primeiro contato é gratuito e sem compromisso.</p>
+          </div>
+          <div class="duvida" data-revelar>
+            <h3>Qual é o prazo?</h3>
+            <p>Depende do tamanho do trabalho. O prazo é combinado junto com o orçamento, antes de qualquer etapa começar.</p>
+          </div>
+          <div class="duvida" data-revelar>
+            <h3>Você faz o meu TCC?</h3>
+            <p>Não. A Significa apoia a parte estatística da pesquisa e explica cada resultado, para que você entenda e defenda o seu próprio trabalho.</p>
+          </div>
+          <div class="duvida" data-revelar>
+            <h3>Quais ferramentas são usadas?</h3>
+            <p>R, Python e Jamovi, entre outras, conforme a necessidade do projeto e a ferramenta que você ou seu orientador preferem.</p>
+          </div>
+          <!-- [A CONFIRMAR] Texto a validar com os professores (CLAUDE.md, seção 8). -->
+          <div class="duvida" data-revelar>
+            <h3>E se a minha pesquisa exigir algo mais complexo?</h3>
+            <p>A Significa é transparente sobre os limites da assessoria. Quando um projeto pede validação metodológica mais aprofundada, é possível indicar caminhos para conversar com professores e pesquisadores da área. Esse apoio é independente e não tem custo.</p>
+          </div>
+          <!-- [A CONFIRMAR] Texto de sigilo (CLAUDE.md, seção 8). -->
+          <div class="duvida" data-revelar>
+            <h3>Meus dados ficam em sigilo?</h3>
+            <p>Sim. Seus dados são usados apenas na sua análise e nunca são compartilhados ou citados sem a sua autorização.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ORÇAMENTO (ESCURO) ===================== -->
+    <section id="orcamento" class="orcamento escuro" aria-labelledby="titulo-orcamento">
+      <div class="container orcamento__corpo">
+        <div class="orcamento__texto" data-revelar>
+          <span class="rotulo">// orçamento</span>
+          <h2 id="titulo-orcamento">Conte sobre a sua pesquisa</h2>
+          <p class="orcamento__apoio">O jeito mais rápido é pelo WhatsApp. Se preferir, preencha o formulário e você recebe uma resposta com os próximos passos.</p>
+          <a href="#formulario-orcamento" class="botao botao--principal" data-whatsapp>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+            Conversar pelo WhatsApp
+          </a>
+          <p class="orcamento__aviso">Não envie sua base de dados agora. Combinamos a melhor forma depois do primeiro contato.</p>
+        </div>
+
+        <form id="formulario-orcamento" class="formulario" action="https://api.web3forms.com/submit" method="POST" data-revelar>
+          <!-- Preenchidos pelo js/main.js -->
+          <input type="hidden" name="access_key" value="">
+          <input type="hidden" name="subject" value="Novo pedido de orçamento pelo site da Significa">
+          <input type="hidden" name="from_name" value="Site da Significa">
+
+          <!-- Honeypot: pessoas não veem este campo; robôs costumam marcá-lo -->
+          <div class="isca" aria-hidden="true">
+            <label>Não marque este campo <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          </div>
+
+          <div class="formulario__linha">
+            <label class="campo">Nome
+              <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required maxlength="120">
+            </label>
+            <label class="campo">WhatsApp ou e-mail
+              <input type="text" name="contato" placeholder="Como prefere ser contatado" required maxlength="160">
+            </label>
+          </div>
+          <div class="formulario__linha">
+            <label class="campo">Tipo de trabalho
+              <select name="tipo_de_trabalho">
+                <option>TCC</option>
+                <option>Iniciação científica</option>
+                <option>Dissertação</option>
+                <option>Tese</option>
+                <option>Artigo científico</option>
+                <option>Outro</option>
+              </select>
+            </label>
+            <label class="campo">Prazo desejado
+              <input type="text" name="prazo" placeholder="Ex.: até março" maxlength="120">
+            </label>
+          </div>
+          <label class="campo campo--inteiro">Sobre a pesquisa
+            <textarea name="sobre_a_pesquisa" rows="4" placeholder="Objetivo, área e o que você precisa" required maxlength="4000"></textarea>
+          </label>
+          <label class="consentimento">
+            <input type="checkbox" name="consentimento" value="Sim" required>
+            <span>Concordo com o uso destes dados apenas para responder ao meu pedido, conforme a <a href="politica-de-privacidade.html">Política de Privacidade</a>.</span>
+          </label>
+          <button type="submit" class="botao botao--ambar">Enviar pedido de orçamento</button>
+          <p class="aviso-envio" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="rodape escuro">
+    <div class="container rodape__corpo">
+      <div class="rodape__marca">
+        <span class="rodape__nome">significa</span>
+        <span>Assessoria Estatística · por Lincon Pacífico</span>
+      </div>
+      <div class="rodape__links">
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="#orcamento">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="#orcamento" class="whats-flutuante" data-whatsapp aria-label="Conversar pelo WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+  </a>
+</body>
+</html>
